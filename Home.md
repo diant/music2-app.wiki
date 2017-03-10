@@ -14,6 +14,7 @@ Usefull links
 * http://rxmarbles.com/
 * http://json2ts.com/
 * https://developer.spotify.com/web-api/
+* https://facebook.github.io/immutable-js/
 
 https://github.com/letsgetrandy/brototype
 
