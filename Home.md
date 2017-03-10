@@ -15,6 +15,7 @@ Usefull links
 * http://json2ts.com/
 * https://developer.spotify.com/web-api/
 * https://facebook.github.io/immutable-js/
+* https://medium.com/@tomsu
 
 https://github.com/letsgetrandy/brototype
 
